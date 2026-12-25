@@ -1,6 +1,6 @@
 // Language and look switches, shared by both pages.
 // data-t: text, data-alt / data-label: alt text and accessible name, data-src: image that follows {lang} and {look}
-const root = document.documentElement
+// Images with {lang} have no src in the HTML, so a visitor downloads one language only
 const all = s => [...document.querySelectorAll(s)]
 const AR = {}
 for (const e of all('[data-t]')) AR[e.dataset.t] = e.innerHTML
@@ -13,11 +13,13 @@ for (const s of all('.strip > ul')) {
   s.after(copy)
 }
 
-const saved = k => { try { return localStorage.getItem(k) } catch { } }
 const save = (k, v) => { try { localStorage.setItem(k, v) } catch { } }
-// First visit: the language of the phone, Arabic if it is not one of ours
-let lang = saved('nexus-lang') ?? navigator.languages.map(l => l.slice(0, 2)).find(l => l === 'ar' || TEXT[l]) ?? 'ar'
-let look = saved('nexus-look') ?? 'm'
+
+function numbers() {
+  const number = n => (+n).toLocaleString(lang === 'ro' ? 'ro' : 'en')
+  for (const e of all('[data-num]')) e.textContent = number(e.dataset.num)
+  for (const e of all('[data-usd]')) e.textContent = lang === 'ro' ? number(e.dataset.usd) + '\u00a0$' : '$' + number(e.dataset.usd)
+}
 
 function render() {
   const t = lang === 'ar' ? AR : TEXT[lang]
@@ -31,9 +33,7 @@ function render() {
     const src = e.dataset.src.replace('{lang}', lang).replace('{look}', look)
     if (e.getAttribute('src') !== src) e.src = src
   }
-  const number = n => (+n).toLocaleString(lang === 'ro' ? 'ro' : 'en')
-  for (const e of all('[data-num]')) e.textContent = number(e.dataset.num)
-  for (const e of all('[data-usd]')) e.textContent = lang === 'ro' ? number(e.dataset.usd) + '\u00a0$' : '$' + number(e.dataset.usd)
+  numbers()
   for (const b of all('[data-lang]')) b.ariaPressed = b.dataset.lang === lang
   for (const b of all('[data-look-to]')) b.ariaPressed = b.dataset.lookTo === look
 }
@@ -61,7 +61,8 @@ async function changeLook(to, button) {
 for (const b of all('[data-lang]')) b.onclick = () => { lang = b.dataset.lang; save('nexus-lang', lang); render() }
 for (const b of all('[data-look-to]')) b.onclick = () => changeLook(b.dataset.lookTo, b)
 render()
-root.style.visibility = ''
+// Shown when the letters are here, so the text does not jump, or after a second
+const shown = Promise.race([letters, new Promise(done => setTimeout(done, 1000))]).then(() => root.style.display = '')
 
 // Hero ring: one full turn when the page opens, then it follows taps and swipes
 const ring = document.querySelector('.ring')
@@ -110,7 +111,7 @@ if (ring) {
   }
   show(0)
   new MutationObserver(() => show(turn)).observe(document.querySelector('.define'), { childList: true })
-  if (!still) visibleImages().then(() => spin(7, 4600))
+  if (!still) shown.then(visibleImages).then(() => spin(7, 4600))
 }
 
 // Partners: cards of one height, stacked only if a whole card fits under the header
@@ -124,6 +125,7 @@ function stack() {
 if (pile) {
   new ResizeObserver(stack).observe(document.querySelector('.pile h2'))
   addEventListener('resize', stack)
+  document.fonts.addEventListener('loadingdone', stack)
 }
 
 // Partners: the slider and the table rows show one scenario
@@ -138,7 +140,7 @@ if (subs) {
     a.dataset.usd = month.dataset.usd
     b.dataset.usd = year.dataset.usd
     rows.forEach((r, i) => r.classList.toggle('on', i === +k))
-    render()
+    numbers()
   }
   subs.oninput = () => pick(subs.value)
   rows.forEach((r, i) => r.onclick = () => pick(i))

@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl" data-look="m">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-t="title">NEXUS | حياة واحدة. منظومة واحدة.</title>
 <meta name="description" content="منظومة رقمية موحدة تربط اللياقة البدنية والتغذية وإدارة الأداء والخدمات المهنية والتجارة والتعليم والإنتاجية">
@@ -11,8 +12,10 @@
 <meta property="og:description" content="One life. One system.">
 <meta property="og:image" content="https://abdullahshbat23.github.io/nexus-website/assets/img/share.jpg">
 <link rel="icon" href="assets/img/mark-m.webp">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="preload" href="assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.style.visibility = 'hidden'; setTimeout(() => document.documentElement.style.visibility = '', 3000)</script>
+<script src="assets/start.js"></script>
 </head>
 <body id="top">
 <svg style="display:none">
@@ -30,7 +33,7 @@
     <a href="partners.html" data-t="navDoor">للشركاء</a>
   </nav>
   <div class="langs" role="group" data-label="langs" aria-label="اللغة">
-    <button data-lang="ar" lang="ar" aria-label="العربية">ع</button><button data-lang="en" lang="en" aria-label="English">EN</button><button data-lang="ro" lang="ro" aria-label="Română">RO</button>
+    <button data-lang="ar" lang="ar" aria-label="ع، العربية">ع</button><button data-lang="en" lang="en" aria-label="EN, English">EN</button><button data-lang="ro" lang="ro" aria-label="RO, Română">RO</button>
   </div>
   <div class="dots" role="group" data-label="looks" aria-label="المظهر">
     <button data-look-to="m" data-label="gold" aria-label="ذهبي"></button><button data-look-to="f" data-label="pink" aria-label="وردي"></button>
@@ -51,13 +54,13 @@
       <div class="ring">
         <img class="athlete" data-src="assets/img/athlete-{look}.webp" src="assets/img/athlete-m.webp" width="902" height="935" alt="" fetchpriority="high">
         <i class="orbit"></i>
-        <span data-go="0" style="--i:0"><img data-src="assets/shots/program-{lang}-{look}.webp" src="assets/shots/program-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="1" style="--i:1"><img data-src="assets/shots/photo-{lang}-{look}.webp" src="assets/shots/photo-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="2" style="--i:2"><img data-src="assets/shots/details-{lang}-{look}.webp" src="assets/shots/details-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="3" style="--i:3"><img data-src="assets/shots/chat-{lang}-{look}.webp" src="assets/shots/chat-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="4" style="--i:4"><img data-src="assets/shots/community-{lang}-{look}.webp" src="assets/shots/community-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="5" style="--i:5"><img data-src="assets/shots/courses-{lang}-{look}.webp" src="assets/shots/courses-ar-m.webp" width="600" height="1299" alt=""></span>
-        <span data-go="6" style="--i:6"><img data-src="assets/shots/timer-{lang}-{look}.webp" src="assets/shots/timer-ar-m.webp" width="600" height="1299" alt=""></span>
+        <span data-go="0" style="--i:0"><img data-src="assets/ring/program-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="1" style="--i:1"><img data-src="assets/ring/photo-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="2" style="--i:2"><img data-src="assets/ring/details-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="3" style="--i:3"><img data-src="assets/ring/chat-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="4" style="--i:4"><img data-src="assets/ring/community-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="5" style="--i:5"><img data-src="assets/ring/courses-{lang}-{look}.webp" width="360" height="779" alt=""></span>
+        <span data-go="6" style="--i:6"><img data-src="assets/ring/timer-{lang}-{look}.webp" width="360" height="779" alt=""></span>
       </div>
     </div>
   </div>
@@ -81,21 +84,21 @@
     <div class="say"><h2><b data-t="featA">ميزات</b> <span data-t="featB">منصة NEXUS</span></h2><p data-t="featP">تقدم منصة NEXUS منظومة رقمية متكاملة تجمع بين التدريب الرياضي، والتغذية، ومتابعة الأداء، والخدمات المتخصصة، والتجارة الرياضية، والتعليم وتنظيم الحياة اليومية.</p></div>
     <div class="feats">
       <div class="show" aria-hidden="true"><div>
-          <img loading="lazy" class="on" style="--y:23%" data-shot="plan" data-src="assets/shots/plan-{lang}-{look}.webp" src="assets/shots/plan-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:40%" data-shot="program" data-src="assets/shots/program-{lang}-{look}.webp" src="assets/shots/program-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:83%" data-shot="addmeal" data-src="assets/shots/addmeal-{lang}-{look}.webp" src="assets/shots/addmeal-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:34%" data-shot="meals" data-src="assets/shots/meals-{lang}-{look}.webp" src="assets/shots/meals-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:11%" data-shot="photo" data-src="assets/shots/photo-{lang}-{look}.webp" src="assets/shots/photo-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:32%" data-shot="reports" data-src="assets/shots/reports-{lang}-{look}.webp" src="assets/shots/reports-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:29%" data-shot="details" data-src="assets/shots/details-{lang}-{look}.webp" src="assets/shots/details-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:15%" data-shot="recap" data-src="assets/shots/recap-{lang}-{look}.webp" src="assets/shots/recap-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:87%" data-shot="stick" data-src="assets/shots/stick-{lang}-{look}.webp" src="assets/shots/stick-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:74%" data-shot="pressure" data-src="assets/shots/pressure-{lang}-{look}.webp" src="assets/shots/pressure-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:27%" data-shot="chat" data-src="assets/shots/chat-{lang}-{look}.webp" src="assets/shots/chat-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:31%" data-shot="coach" data-src="assets/shots/coach-{lang}-{look}.webp" src="assets/shots/coach-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:19%" data-shot="community" data-src="assets/shots/community-{lang}-{look}.webp" src="assets/shots/community-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:48%" data-shot="timer" data-src="assets/shots/timer-{lang}-{look}.webp" src="assets/shots/timer-ar-m.webp" width="600" height="1299" alt="">
-          <img loading="lazy" style="--y:22%" data-shot="courses" data-src="assets/shots/courses-{lang}-{look}.webp" src="assets/shots/courses-ar-m.webp" width="600" height="1299" alt="">
+          <img loading="lazy" class="on" style="--y:23%" data-shot="plan" data-src="assets/shots/plan-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:40%" data-shot="program" data-src="assets/shots/program-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:83%" data-shot="addmeal" data-src="assets/shots/addmeal-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:34%" data-shot="meals" data-src="assets/shots/meals-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:11%" data-shot="photo" data-src="assets/shots/photo-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:32%" data-shot="reports" data-src="assets/shots/reports-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:29%" data-shot="details" data-src="assets/shots/details-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:15%" data-shot="recap" data-src="assets/shots/recap-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:87%" data-shot="stick" data-src="assets/shots/stick-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:74%" data-shot="pressure" data-src="assets/shots/pressure-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:27%" data-shot="chat" data-src="assets/shots/chat-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:31%" data-shot="coach" data-src="assets/shots/coach-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:19%" data-shot="community" data-src="assets/shots/community-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:48%" data-shot="timer" data-src="assets/shots/timer-{lang}-{look}.webp" width="600" height="1299" alt="">
+          <img loading="lazy" style="--y:22%" data-shot="courses" data-src="assets/shots/courses-{lang}-{look}.webp" width="600" height="1299" alt="">
           <span><img data-src="assets/img/mark-{look}.webp" src="assets/img/mark-m.webp" width="142" height="125" alt=""><em class="soon" data-t="soon">قريباً</em></span>
       </div></div>
       <div class="list">
@@ -143,7 +146,7 @@
     <div class="duo">
       <figure class="meal"><img loading="lazy" src="assets/img/meal.webp" width="1200" height="638" alt="">
         <span data-t="m1">دجاج مشوي 180 غ</span><span data-t="m2">رز 200 غ</span><span data-t="m3">سلطة خضراء 120 غ</span></figure>
-      <figure class="plan"><span class="phone"><img loading="lazy" data-src="assets/shots/editor-{lang}-{look}.webp" src="assets/shots/editor-ar-m.webp" data-alt="a2" alt="المدرب" width="600" height="1299"></span></figure>
+      <figure class="plan"><span class="phone"><img loading="lazy" data-src="assets/shots/editor-{lang}-{look}.webp" data-alt="a2" alt="المدرب" width="600" height="1299"></span></figure>
     </div>
   </div>
 </section>
@@ -152,10 +155,10 @@
   <div class="wrap">
     <div class="say"><h2><b data-t="accA">أربعة حسابات</b> <span data-t="accB">لكل واحد شاشته</span></h2></div>
     <div class="people">
-      <article><img loading="lazy" data-src="assets/shots/home2-{lang}-{look}.webp" src="assets/shots/home2-ar-m.webp" data-alt="a1" alt="اللاعب" width="600" height="1299"><h3 data-t="a1">اللاعب</h3><p data-t="a1p">يسجّل تمارينه ووجباته والماء، ويراسل مدربه، ويرى تقدمه.</p></article>
-      <article><img loading="lazy" data-src="assets/shots/coach-{lang}-{look}.webp" src="assets/shots/coach-ar-m.webp" data-alt="a2" alt="المدرب" width="600" height="1299"><h3 data-t="a2">المدرب</h3><p data-t="a2p">يكتب البرامج من قالب جاهز أو من الصفر، ويحدد الأهداف اليومية، ويصله تنبيه إذا مرض لاعب. ويستخدم NEXUS مجاناً.</p></article>
-      <article><img loading="lazy" data-src="assets/shots/company-{lang}.webp" src="assets/shots/company-ar.webp" data-alt="a3" alt="الشركة" width="600" height="1299"><h3 data-t="a3">الشركة</h3><p data-t="a3p">صفحة موثقة تنشر النصائح والأخبار بالنص والصور والفيديو.</p></article>
-      <article><img loading="lazy" data-src="assets/shots/admin-{lang}.webp" src="assets/shots/admin-ar.webp" data-alt="a4" alt="الإدارة" width="600" height="1299"><h3 data-t="a4">الإدارة</h3><p data-t="a4p">تدير المدربين والأرباح والإحصاءات والإشعارات، وتراجع المنشورات المبلّغ عنها.</p></article>
+      <article><img loading="lazy" data-src="assets/shots/home2-{lang}-{look}.webp" data-alt="a1" alt="اللاعب" width="600" height="1299"><h3 data-t="a1">اللاعب</h3><p data-t="a1p">يسجّل تمارينه ووجباته والماء، ويراسل مدربه، ويرى تقدمه.</p></article>
+      <article><img loading="lazy" data-src="assets/shots/coach-{lang}-{look}.webp" data-alt="a2" alt="المدرب" width="600" height="1299"><h3 data-t="a2">المدرب</h3><p data-t="a2p">يكتب البرامج من قالب جاهز أو من الصفر، ويحدد الأهداف اليومية، ويصله تنبيه إذا مرض لاعب. ويستخدم NEXUS مجاناً.</p></article>
+      <article><img loading="lazy" data-src="assets/shots/company-{lang}.webp" data-alt="a3" alt="الشركة" width="600" height="1299"><h3 data-t="a3">الشركة</h3><p data-t="a3p">صفحة موثقة تنشر النصائح والأخبار بالنص والصور والفيديو.</p></article>
+      <article><img loading="lazy" data-src="assets/shots/admin-{lang}.webp" data-alt="a4" alt="الإدارة" width="600" height="1299"><h3 data-t="a4">الإدارة</h3><p data-t="a4p">تدير المدربين والأرباح والإحصاءات والإشعارات، وتراجع المنشورات المبلّغ عنها.</p></article>
     </div>
   </div>
 </section>
@@ -222,7 +225,7 @@
   <div class="wrap">
     <div><a class="logo" href="#top"><img data-src="assets/img/mark-{look}.webp" src="assets/img/mark-m.webp" width="142" height="125" alt=""><img data-src="assets/img/wordmark-{look}.webp" src="assets/img/wordmark-m.webp" width="380" height="65" alt="NEXUS"></a>
       <ul class="words"><li data-t="w1">تمرّن</li><li data-t="w2">تغذَّ</li><li data-t="w3">انمُ</li><li data-t="w4">تطوّر</li></ul></div>
-    <nav>
+    <nav aria-label="NEXUS">
       <a href="#features" data-t="navFeatures">الميزات</a><a href="#accounts" data-t="navAccounts">الحسابات</a><a href="#looks" data-t="navLooks">ذهبي ووردي</a><a href="#price" data-t="navPrice">السعر</a><a href="partners.html" data-t="navDoor">للشركاء</a><a href="#contact" data-t="navContact">تواصل</a>
     </nav>
     <div class="reach"><a href="https://wa.me/40775682081"><bdi dir="ltr">+40 775 682 081</bdi></a><a href="https://www.instagram.com/nexus31959"><bdi dir="ltr">@nexus31959</bdi></a></div>
